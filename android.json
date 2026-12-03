@@ -3,13 +3,13 @@
   "platform": "android",
   "channel": "northAmerica",
   "packageId": "com.example.pilinara.dev",
-  "versionName": "2.6.2-na-fastest",
-  "buildNumber": 31,
-  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-fastest-31/PiliNara.apk",
-  "sha256": "4d0385a1df5eb8116a8a75d087a544405cafd558c7e203becb1f3aa71ee83c3b",
-  "sizeBytes": 77536674,
+  "versionName": "2.6.2-na-renew",
+  "buildNumber": 32,
+  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-renew-32/PiliNara.apk",
+  "sha256": "768bfd16356dd551551a7e7fb4e8dc60c74751cca2fb1c7d285553b58a256c82",
+  "sizeBytes": 77618450,
   "releaseNotes": [
-    "修 30 版开播偶尔很慢：慢的块直接交给测出来最快的节点，不再一个个往下试。",
-    "按实测速度分块：新块只给够快的节点；冷门视频开头到手从 7–10 秒降到 2–4 秒（实测）。"
+    "视频放久了回来不再一直转圈：播放地址快过期时自动换新的，从原位置接着播，暂停的保持暂停。",
+    "首页一次刷新约 20 个视频（原来 10～12 个）；点首页卡片开播更快。"
   ]
 }
