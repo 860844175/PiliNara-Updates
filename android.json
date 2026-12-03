@@ -3,13 +3,14 @@
   "platform": "android",
   "channel": "northAmerica",
   "packageId": "com.example.pilinara.dev",
-  "versionName": "2.6.2-na-fullrow",
-  "buildNumber": 33,
-  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-fullrow-33/PiliNara.apk",
-  "sha256": "5dbadef6c89739b565cb38dbfd4d1af07d36655724247640abb912abe34f408c",
-  "sizeBytes": 77635170,
+  "versionName": "2.6.2-na-decoder",
+  "buildNumber": 34,
+  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-decoder-34/PiliNara.apk",
+  "sha256": "cacc40fe1d0a891f7f574ac09f9afafd697fdfdb5fbbe95df8a5c3857d3a4261",
+  "sizeBytes": 77632550,
   "releaseNotes": [
-    "刷新后「上次看到这里」上面不再空一格、过一会儿又跳出来一个：凑不满的那个放到往下翻加载更多时。",
-    "包含 32 版的全部改动：播放地址过期自动换新、首页一次约 20 个。"
+    "偶尔点开视频一直黑屏、一直「缓冲中」修好了：硬解卡住 2 秒就自动改用软解，画质不变，不用重新打开。",
+    "播放诊断会记下「没能用硬解，改用软解」，方便以后查黑屏原因。",
+    "包含 33 版及以前的全部改动。"
   ]
 }
