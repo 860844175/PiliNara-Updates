@@ -3,13 +3,13 @@
   "platform": "android",
   "channel": "northAmerica",
   "packageId": "com.example.pilinara.dev",
-  "versionName": "2.6.2-na-renew",
-  "buildNumber": 32,
-  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-renew-32/PiliNara.apk",
-  "sha256": "768bfd16356dd551551a7e7fb4e8dc60c74751cca2fb1c7d285553b58a256c82",
-  "sizeBytes": 77618450,
+  "versionName": "2.6.2-na-fullrow",
+  "buildNumber": 33,
+  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-fullrow-33/PiliNara.apk",
+  "sha256": "5dbadef6c89739b565cb38dbfd4d1af07d36655724247640abb912abe34f408c",
+  "sizeBytes": 77635170,
   "releaseNotes": [
-    "视频放久了回来不再一直转圈：播放地址快过期时自动换新的，从原位置接着播，暂停的保持暂停。",
-    "首页一次刷新约 20 个视频（原来 10～12 个）；点首页卡片开播更快。"
+    "刷新后「上次看到这里」上面不再空一格、过一会儿又跳出来一个：凑不满的那个放到往下翻加载更多时。",
+    "包含 32 版的全部改动：播放地址过期自动换新、首页一次约 20 个。"
   ]
 }
