@@ -3,14 +3,14 @@
   "platform": "android",
   "channel": "northAmerica",
   "packageId": "com.example.pilinara.dev",
-  "versionName": "2.6.2-na-decoder",
-  "buildNumber": 34,
-  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-decoder-34/PiliNara.apk",
-  "sha256": "cacc40fe1d0a891f7f574ac09f9afafd697fdfdb5fbbe95df8a5c3857d3a4261",
-  "sizeBytes": 77632550,
+  "versionName": "2.6.2-na-menu",
+  "buildNumber": 35,
+  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-menu-35/PiliNara.apk",
+  "sha256": "cfff2a630ab2bc3646a4149ad0267cc893de4b9804bf89425f63da57c2d05afd",
+  "sizeBytes": 77661306,
   "releaseNotes": [
-    "偶尔点开视频一直黑屏、一直「缓冲中」修好了：硬解卡住 2 秒就自动改用软解，画质不变，不用重新打开。",
-    "播放诊断会记下「没能用硬解，改用软解」，方便以后查黑屏原因。",
-    "包含 33 版及以前的全部改动。"
+    "横屏看完不再退回竖屏，直接在结束画面里选下一个。",
+    "播放页右上角 ⋮ 菜单重新排了：常用的放第一屏，其余收进「更多设置」，一项没少；全屏时底栏已有的不再重复，横屏时菜单变窄。",
+    "包含 34 版及以前的全部改动。"
   ]
 }
