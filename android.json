@@ -3,14 +3,15 @@
   "platform": "android",
   "channel": "northAmerica",
   "packageId": "com.example.pilinara.dev",
-  "versionName": "2.6.2-na-menu",
-  "buildNumber": 35,
-  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-menu-35/PiliNara.apk",
-  "sha256": "cfff2a630ab2bc3646a4149ad0267cc893de4b9804bf89425f63da57c2d05afd",
-  "sizeBytes": 77661306,
+  "versionName": "2.6.2-na-fullscreen",
+  "buildNumber": 36,
+  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-fullscreen-36/PiliNara.apk",
+  "sha256": "fe821d4edbe21adb5cb65ca01f5608025c3f9bc891438cf4362b50af6c754256",
+  "sizeBytes": 77704778,
   "releaseNotes": [
-    "横屏看完不再退回竖屏，直接在结束画面里选下一个。",
-    "播放页右上角 ⋮ 菜单重新排了：常用的放第一屏，其余收进「更多设置」，一项没少；全屏时底栏已有的不再重复，横屏时菜单变窄。",
-    "包含 34 版及以前的全部改动。"
+    "全屏底栏的按钮换成纯文字，改过的倍速、字幕用 B站粉标出来。",
+    "新的 〰 开关：把高能曲线和章节名一起收起来，只专心看视频；关掉时当前章节名写在时间后面。会记住你的选择。",
+    "全屏时画面比例和点赞、投币、收藏、分享挪进 ⋮ 菜单第一屏，顶栏更干净。",
+    "包含 35 版及以前的全部改动。"
   ]
 }
