@@ -3,15 +3,15 @@
   "platform": "android",
   "channel": "northAmerica",
   "packageId": "com.example.pilinara.dev",
-  "versionName": "2.6.2-na-fullscreen",
-  "buildNumber": 36,
-  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-fullscreen-36/PiliNara.apk",
-  "sha256": "fe821d4edbe21adb5cb65ca01f5608025c3f9bc891438cf4362b50af6c754256",
-  "sizeBytes": 77704778,
+  "versionName": "2.6.2-na-covers",
+  "buildNumber": 37,
+  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-covers-37/PiliNara.apk",
+  "sha256": "b223c510d3faf6858aa3dd11b37f57f2ef0572898f51bf1fdefc71cd51ba1d9d",
+  "sizeBytes": 77752130,
   "releaseNotes": [
-    "全屏底栏的按钮换成纯文字，改过的倍速、字幕用 B站粉标出来。",
-    "新的 〰 开关：把高能曲线和章节名一起收起来，只专心看视频；关掉时当前章节名写在时间后面。会记住你的选择。",
-    "全屏时画面比例和点赞、投币、收藏、分享挪进 ⋮ 菜单第一屏，顶栏更干净。",
-    "包含 35 版及以前的全部改动。"
+    "首页封面、头像不再一直是灰的：一个图片域名连不上时，自动向另一个要同一张图。",
+    "播放时手机里的中转断了会在原位置自己接上，画质和已经下好的部分都保留。",
+    "改直连时先同时试几个节点，用最先通的。",
+    "包含 36 版及以前的全部改动。"
   ]
 }
