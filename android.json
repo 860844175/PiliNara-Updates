@@ -3,15 +3,14 @@
   "platform": "android",
   "channel": "northAmerica",
   "packageId": "com.example.pilinara.dev",
-  "versionName": "2.6.2-na-unseen",
-  "buildNumber": 38,
-  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-unseen-38/PiliNara.apk",
-  "sha256": "f18f1f01b9410368b5e0d4cf3f407471f5c91e0241b591f5d951d6743d1b17d4",
-  "sizeBytes": 77777078,
+  "versionName": "2.6.2-na-seek",
+  "buildNumber": 39,
+  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-seek-39/PiliNara.apk",
+  "sha256": "6279c94daf9aaa4f4214505eb39834134263e0298336bd629e7ea750cdfb52c9",
+  "sizeBytes": 77799158,
   "releaseNotes": [
-    "3 天内在首页刷到过、但没点开的视频不再出现，用后面的视频补上；可以在设置的「推荐流」里关掉。",
-    "看完全屏视频退出来，底栏和看到的页面对得上了。",
-    "断网重连时进度不再变成 0:00。",
-    "包含 37 版及以前的全部改动。"
+    "快进后遇到不回应的视频服务器，不再一卡二十秒：1.2 秒没回应就同时去问别的，谁先回就用谁。",
+    "换上来的好服务器不再被误判成「太慢」。画质不变。",
+    "包含 38 版及以前的全部改动。"
   ]
 }
