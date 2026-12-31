@@ -3,14 +3,18 @@
   "platform": "android",
   "channel": "northAmerica",
   "packageId": "com.example.pilinara.dev",
-  "versionName": "2.6.2-na-seek",
-  "buildNumber": 39,
-  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-seek-39/PiliNara.apk",
-  "sha256": "6279c94daf9aaa4f4214505eb39834134263e0298336bd629e7ea750cdfb52c9",
-  "sizeBytes": 77799158,
+  "versionName": "2.6.2-na-motion",
+  "buildNumber": 41,
+  "downloadUrl": "https://github.com/860844175/PiliNara-NorthAmerica/releases/download/v2.6.2-na-motion-41/PiliNara.apk",
+  "sha256": "1436b46eb3f898a233c23b4dc256b794dfdd93324bd6cba5a46126c3e7d3635e",
+  "sizeBytes": 27353458,
   "releaseNotes": [
-    "快进后遇到不回应的视频服务器，不再一卡二十秒：1.2 秒没回应就同时去问别的，谁先回就用谁。",
-    "换上来的好服务器不再被误判成「太慢」。画质不变。",
-    "包含 38 版及以前的全部改动。"
+    "从列表点开视频更快：在列表上停一下，视频地址就提前取好。模拟器上测，热门列表点开从 2.7 秒降到 1.8 秒。用流量时不提前取。",
+    "动起来跟手了：底栏和搜索行跟着手指一起收，按住底栏可以左右滑着选。打开视频时只有画面在动；返回时首页不动，画面直接缩进小窗。中途点返回，画面飞回原来的卡片。在画面上往上滑进全屏，画面跟着手指转，没滑够就放回去。首页下拉时列表跟着手指走，新视频把旧的推下去。新页面从右边推进来，返回手势拖着页面走。",
+    "五个面板换了新样子：更多、画质、定时关闭、弹幕设置、选集用同一套样式，点了马上动，可以往下拖掉。倍速是一条，能直接滑；选集每 50 集一段，点一下就跳过去。",
+    "打开视频不再闪黑：封面一直盖到画面出来，简介加载时不往下跳。",
+    "点赞按下就变，失败会变回去并说明原因。",
+    "修好的问题：缓存被系统删掉后不再一直转圈；倍速菜单的勾跟着变；从“我的”回首页搜索框不再消失；没登录时“动态”直接给登录按钮；存坏的封面会重新下载，不再一直是灰的。",
+    "安装包从 78MB 降到 28MB。"
   ]
 }
